@@ -12,7 +12,34 @@ import Image from "next/image"
 // Complete tournament results data from DFWTT website
 const roundRobinResults = [
  // 2026 Results
-  {
+ {
+    date: "2026-12-06",  
+    classA: [
+      { rank: 1, name: "Ranjit Rayamajhi" },
+      { rank: 2, name: "Keith Pech" },
+      { rank: "3-4", name: "Yizhou Zhao, Pratyush Mohanty" },
+      { rank: 5, name: "Max Dillow" },
+      { rank: 6, name: "Nicholas Senturia" }, 
+      { rank: "7-8", name: "Brandon Gardner, Dylan Ley" },
+      { rank: "9-10", name: "Amir Dan, Allen Chuang" },
+      { rank: "11-12", name: "Saahaj Gade, Kanika Dusad" },            
+     ],
+    classB: [
+      { rank: 1, name: "Douglas Zhuang" },
+      { rank: 2, name: "Ademayowa Owobamirin" },
+      { rank: "3-4", name: "Raj Kumar Vigrahala, Mark Sebedra" },
+      { rank: "5-6", name: "Takotoshi Mii, Chetan Kokil" },
+      { rank: 7, name: "Norman Lehr" },
+      { rank: 8, name: "Raymond Sacco" },            
+     ],
+    classC: [
+      { rank: "1-2", name: "David Williams, Franklin Du" },
+      { rank: 3, name: "Tushi Jana" },
+      { rank: 4, name: "Kamali Jana" },
+      { rank: 5, name: "Markie Sabedra" },
+     ],    
+ },     
+ {
     date: "2026-11-29",  
     classA: [
       { rank: 1, name: "Seth Pech" },
