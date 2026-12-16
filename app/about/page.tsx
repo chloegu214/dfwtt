@@ -130,6 +130,33 @@ export default function AboutPage() {
           <p>&nbsp;</p>
     */ }
 
+      {/* Congratulations Section */}
+          <Alert className="border-black-200 bg-green-50">
+            <AlertDescription className="text-black-800">
+              <div className="space-y-2">
+                <p className="font-semibold text-lg">
+                  Congratulations!
+                </p>
+                <p>
+                  Congratulations to our coach Seth Pech for winning the
+                  December 5th &quot;2026 Final Smash @HITTA&quot;!
+                </p>
+                <div className="flex justify-center pt-2">
+                  <Image
+                    src="/images/seth-pech-2026-final-smash.jpg"
+                    alt="Coach Seth Pech and fellow award winners holding trophies at the 2026 HITTA Final Smash"
+                    width={1199}
+                    height={1600}
+                    sizes="(max-width: 768px) 100vw, 448px"
+                    className="w-full max-w-md h-auto rounded-lg shadow-md border border-gray-200"
+                  />
+                </div>
+              </div>
+            </AlertDescription>
+          </Alert>
+
+          <p>&nbsp;</p>
+
       {/* Flyers Section */}
           <Alert className="border-black-200 bg-blue-50">
             <AlertDescription className="text-black-800">
