@@ -6,7 +6,7 @@ const currentNews = [
     date: "November 7, 2026",
     title: "2026 DFWTT Fall Open",
     content:
-      "DFWTT hosted its yearly Fall Open tournament on November 7th at the Irving Cimarron Recreation Center.",
+      "DFWTT hosted its yearly Fall Open tournament on November 7th at the Irving Cimarron Recreation Center. The tournament raised $120 for the American Red Cross - International Services Fund. ",
     category: "Tournament",
     hasPhotos: true,
     links: [
@@ -20,7 +20,7 @@ const currentNews = [
     date: "September 19, 2026",
     title: "2026 Chinese Double Ten",
     content:
-      "DFWTT hosted its yearly Chinese Double Ten Celebration tournament on September 19th at the Irving Cimarron Recreation Center.",
+      "DFWTT hosted its yearly Chinese Double Ten Celebration tournament on September 19th at the Irving Cimarron Recreation Center. The tournament raised $130 to the Dallas Chinese Community Center.",
     category: "Tournament",
     hasPhotos: true,
     links: [
