@@ -13,6 +13,31 @@ import Image from "next/image"
 const roundRobinResults = [
  // 2026 Results
  {
+    date: "2026-12-20",  
+    classA: [
+      { rank: 1, name: "Seth Pech" },
+      { rank: 2, name: "Vihaan Desaraju" },
+      { rank: 3, name: "Ranjit Rayamajhi" },
+      { rank: 4, name: "Bernard Mensah" },
+      { rank: "5-6", name: "Max Dillow, Ivan Tsai" },
+      { rank: 7, name: "Vedanth Aswin" }, 
+     ],
+    classB: [
+      { rank: 1, name: "Mark Sabedra" },
+      { rank: 2, name: "Ademayowa Owobamirin" },
+      { rank: 3, name: "Allen Chuang" },
+      { rank: 4, name: "Arjun Dharangaonkar" },
+      { rank: 5, name: "Takatoshi Mii" },
+      { rank: 6, name: "Douglas Zhuang" },
+      { rank: 7, name: "Qihan Lin" },
+      { rank: 8, name: "Norman Lehr" },
+      { rank: "9-10", name: "Raj Kumar Vigrahala, Rodney Miyakawa" },
+      { rank: 11, name: "Raymond Sacco" },
+      { rank: "12-14", name: "Kamali Jana, Tushi Jana, Markie Sabedra" },
+      { rank: 15, name: "Sarthak Singh" }, 
+     ],
+ }, 
+ {
     date: "2026-12-13",  
     classA: [
       { rank: 1, name: "Seth Pech" },
