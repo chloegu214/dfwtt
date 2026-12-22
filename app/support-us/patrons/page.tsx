@@ -18,9 +18,14 @@ const donationHistory = [
         organization: "American Red Cross",
         cause: "International Services",
       },           
-      { amount: "130", organization: "Dallas Chinese Community Center" },      
+      { amount: "130", organization: "Dallas Chinese Community Center" },
+      {
+        amount: "146",
+        organization: "American Red Cross",
+        cause: "Service to the Armed Forces",
+      },                       
     ],
-    totalAmount: 250,
+    totalAmount: 396,
   },
   {
     year: "2025",
@@ -392,7 +397,7 @@ export default function PatronsPage() {
             <p className="text-xl text-green-100 max-w-3xl mx-auto mb-8">
               Every tournament participant contributes to charity through our $2
               donation program. Together, we've donated{" "}
-              <span className="font-bold text-yellow-300">$15,437.57</span> to
+              <span className="font-bold text-yellow-300">$15,583.57</span> to
               support communities in need.
             </p>
 

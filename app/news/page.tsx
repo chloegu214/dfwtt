@@ -65,7 +65,7 @@ const currentNews = [
     date: "March 14, 2026",
     title: "2026 DFWTT Spring Open",
     content:
-      "DFWTT hosted its Spring Open on March 14th at the Cimarron Recreation Center.",
+      "DFWTT hosted its Spring Open on March 14th at the Cimarron Recreation Center. The tournament raised $146 for the American Red Cross - Service to the Armed Forces Fund. ",
     category: "Tournament",
     hasPhotos: true,
     links: [
