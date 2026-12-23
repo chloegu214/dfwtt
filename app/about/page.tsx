@@ -95,7 +95,7 @@ export default function AboutPage() {
                   Holiday Schedule:
                 </p>
                  <p>
-                    Cimarron TT club will be OPEN on Mondays (December 21 and 28) and Saturdays (December 30, January 2).
+                    Cimarron TT club will be OPEN on Mondays (December 21 and 28) and Saturdays (December 26, January 2).
                 </p>                 
                 <p>
                     Heights TT club will be OPEN on Sundays (December 27, January 3), but will be CLOSED on Fridays (December 25 and January 1).
