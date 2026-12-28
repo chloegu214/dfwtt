@@ -12,6 +12,33 @@ import Image from "next/image"
 // Complete tournament results data from DFWTT website
 const roundRobinResults = [
  // 2026 Results
+  {
+    date: "2026-12-27",  
+    classA: [
+      { rank: 1, name: "Dhruv Dusad" },
+      { rank: 2, name: "Ranjit Rayamajhi" },
+      { rank: "3-4", name: "Nicholas Senturia, Ivan Tsai" },
+      { rank: 5, name: "Max Dillow" },
+      { rank: 6, name: "Yiyang Wang" },
+      { rank: 7, name: "Qihan Lin" }, 
+      { rank: 8, name: "Andrew O'Sullivan" },       
+     ],
+    classB: [
+      { rank: 1, name: "Mark Sabedra" },
+      { rank: 2, name: "Takatoshi Mii" },
+      { rank: 3, name: "Allen Chuang" },
+      { rank: 4, name: "Raj Kumar Vigrahala" },
+      { rank: 5, name: "Ademayowa Owobamirin" },
+      { rank: 6, name: "Douglas Zhuang" },
+      { rank: 7, name: "Yosef Lender" },
+      { rank: 8, name: "Norman Lehr" },
+      { rank: 9, name: "Kanika Dusad" },
+      { rank: 10, name: "Rodney Miyakawa" },
+      { rank: 11, name: "Tim O'Sullivan" },
+      { rank: 12, name: "Markie Sabedra" },
+      { rank: 13, name: "Franklin Du" },      
+     ],
+ }, 
  {
     date: "2026-12-20",  
     classA: [
@@ -23,8 +50,8 @@ const roundRobinResults = [
       { rank: 7, name: "Vedanth Aswin" }, 
      ],
     classB: [
-      { rank: 1, name: "Mark Sabedra" },
-      { rank: 2, name: "Ademayowa Owobamirin" },
+      { rank: 1, name: "Ademayowa Owobamirin" },
+      { rank: 2, name: "Mark Sabedra" },
       { rank: 3, name: "Allen Chuang" },
       { rank: 4, name: "Arjun Dharangaonkar" },
       { rank: 5, name: "Takatoshi Mii" },
